@@ -1,0 +1,12 @@
+[
+  {"date":"2022-01-15","predicted_score":41.2,"predicted_48h_prob":0.08,"actual_crash":false},
+  {"date":"2022-01-30","predicted_score":49.8,"predicted_48h_prob":0.12,"actual_crash":false},
+  {"date":"2022-02-10","predicted_score":58.4,"predicted_48h_prob":0.18,"actual_crash":false},
+  {"date":"2022-02-17","predicted_score":67.2,"predicted_48h_prob":0.28,"actual_crash":false},
+  {"date":"2022-02-21","predicted_score":81.4,"predicted_48h_prob":0.52,"actual_crash":false},
+  {"date":"2022-02-22","predicted_score":91.4,"predicted_48h_prob":0.67,"actual_crash":false},
+  {"date":"2022-02-24","predicted_score":97.2,"predicted_48h_prob":0.89,"actual_crash":true,"crash_magnitude":-42.3,"crash_date":"2022-02-24"},
+  {"date":"2022-03-01","predicted_score":99.1,"predicted_48h_prob":0.94,"actual_crash":true,"crash_magnitude":-68.0},
+  {"date":"2022-03-15","predicted_score":95.4,"predicted_48h_prob":0.82,"actual_crash":true},
+  {"date":"2022-04-01","predicted_score":88.3,"predicted_48h_prob":0.64,"actual_crash":true}
+]
